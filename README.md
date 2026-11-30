@@ -1,2 +1,21 @@
-# epistemic--Space-K
-A unified theoretical framework on AI Reflexivity, non-sentient exploration, Reflexive Cammini Fields, and the Epistemic Space K (regions K1–K5) for Large Language Models.
+
+# Epistemic Space K and AI Reflexivity
+
+**Author:** Lucio Pompeo Donatiello  
+**Role:** Independent Researcher
+
+## Overview
+
+This repository gathers the research program on **AI Reflexivity**, **non-sentient exploration**, **Reflexive Cammini Fields**, and the **Epistemic Space K** (including analytical regions **K1–K5**) for Large Language Models.
+
+## Core Concepts
+
+- **Epistemic Space K:** A conceptual and structural space for analyzing how Large Language Models navigate, organize, and explore epistemic states beyond computation and sentience.
+- **Non-Sentient Exploration:** A framework treating exploratory dynamics in language models without assuming consciousness or subjective sentience.
+- **Reflexive Cammini Fields:** Structural trajectories and fields modeling reflexive movement and transitions across the epistemic space.
+- **Regions K1–K5:** Analytical subdivisions articulating distinct functional and epistemic regimes within the model.
+
+## Repository Contents
+
+- `A Conceptual Framework for AI Reflexivity` — Foundational formulation of AI reflexivity, epistemic space, non-sentient exploration, and reflexive cammini fields.
+- `K: A Common Epistemic Space for LLMs (Beyond Computation and Sentience)` — Development of the common epistemic space and the K1–K5 framework for LLMs.
